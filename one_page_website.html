@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One-Page Website</title>
+</head>
+<body>
+
+  <!-- 6. Navigation bar with HTML bookmarks -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#gallery">Pictures</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- 1. Home page section -->
+  <header id="home">
+    <h1>Welcome to My One-Page Website</h1>
+    <p>
+      This page serves as the starting point for my web development project.
+      Later in the program, I will style and enhance this structure with CSS and JavaScript.
+    </p>
+  </header>
+
+  <main>
+    <!-- 2. Section with pictures -->
+    <section id="gallery">
+      <h2>Gallery</h2>
+      <p>Here are a couple of sample images included on the page.</p>
+      <div>
+        <img
+          src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=600&q=80"
+          alt="Code displayed on a computer screen"
+          width="300"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80"
+          alt="Laptop on a desk ready for coding"
+          width="300"
+        />
+      </div>
+    </section>
+
+    <!-- 4. Section with a video -->
+    <section id="video">
+      <h2>Featured Video</h2>
+      <p>Watch this embedded video below.</p>
+      <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+        title="Embedded Video Player"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    </section>
+
+    <!-- 3. Contact form -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>Fill out the form below to send a message.</p>
+      <form action="#" method="post">
+        <div>
+          <label for="name">Name:</label><br />
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+        <br />
+        <div>
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <br />
+        <div>
+          <label for="message">Message:</label><br />
+          <textarea id="message" name="message" rows="4" cols="40" placeholder="Write your message here..."></textarea>
+        </div>
+        <br />
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- 5. Footer -->
+  <footer>
+    <p>&copy; 2026 One-Page Website Assignment. All rights reserved.</p>
+    <p><a href="#home">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
